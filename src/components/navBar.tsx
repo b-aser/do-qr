@@ -20,10 +20,7 @@ export type NavBarProps = {
 };
 
 const DEFAULT_LINKS: NavLink[] = [
-  { label: "Features", href: "#features" },
-  { label: "Templates", href: "#templates" },
-  { label: "Pricing", href: "#pricing" },
-  { label: "Docs", href: "#docs" },
+  { label: "Privacy", href: "/privacy" },
 ];
 
 export default function NavBar({
