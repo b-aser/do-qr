@@ -78,6 +78,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >
+      <meta name="google-site-verification" content="Klrgub-yt44dkPpnZfrd4VYm2_KtzZ_gpSIWrKp58cc" />
       <body className="min-h-full flex flex-col">
         <NavBar />
         {children}
