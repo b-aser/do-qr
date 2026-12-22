@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <style>
+    .bg { fill: #171717; }
+    .fg { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #ffffff; }
+      .fg { fill: #171717; }
+    }
+  </style>
+  <rect class="bg" width="32" height="32" rx="7" />
+  <!-- Top-left finder -->
+  <path class="fg" fill-rule="evenodd" d="M5,5 h9 v9 h-9 z M7.2,7.2 v4.6 h4.6 v-4.6 z" />
+  <rect class="fg" x="8.3" y="8.3" width="2.4" height="2.4" />
+  <!-- Top-right finder -->
+  <path class="fg" fill-rule="evenodd" d="M18,5 h9 v9 h-9 z M20.2,7.2 v4.6 h4.6 v-4.6 z" />
+  <rect class="fg" x="21.3" y="8.3" width="2.4" height="2.4" />
+  <!-- Bottom-left finder -->
+  <path class="fg" fill-rule="evenodd" d="M5,18 h9 v9 h-9 z M7.2,20.2 v4.6 h4.6 v-4.6 z" />
+  <rect class="fg" x="8.3" y="21.3" width="2.4" height="2.4" />
+  <!-- Bottom-right data modules -->
+  <rect class="fg" x="18" y="18" width="3" height="3" rx="0.5" />
+  <rect class="fg" x="24" y="18" width="3" height="3" rx="0.5" />
+  <rect class="fg" x="21" y="21" width="3" height="3" rx="0.5" />
+  <rect class="fg" x="18" y="24" width="3" height="3" rx="0.5" />
+  <rect class="fg" x="24" y="24" width="3" height="3" rx="0.5" />
+</svg>

@@ -7,9 +7,12 @@ import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | QR-er",
+  title: "Privacy Policy",
   description:
     "How QR-er handles your data: 100% client-side QR code generation with no accounts, no cookies, no tracking, and no server uploads.",
+  alternates: {
+    canonical: "/privacy",
+  },
 };
 
 const LAST_UPDATED = "December 22, 2026";

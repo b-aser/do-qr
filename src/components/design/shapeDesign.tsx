@@ -311,7 +311,7 @@ export default function ShapeDesign({ value, onChange }: ShapeDesignProps) {
   return (
     <div className="flex flex-col gap-5 text-sm">
       {/* Body style & colors */}
-      <div className="flex flex-col gap-4 rounded-lg border border-border bg-muted/20 p-4">
+      <div className="flex flex-col gap-4 rounded-lg border border-border bg-muted/20 p-3 sm:p-4">
         <p className="font-medium text-foreground">Shape style</p>
 
         <div className="flex gap-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
@@ -378,7 +378,7 @@ export default function ShapeDesign({ value, onChange }: ShapeDesignProps) {
       <Separator />
 
       {/* Borders section: border style, center style, border color, center color */}
-      <div className="flex flex-col gap-4 rounded-lg border border-border bg-muted/20 p-4">
+      <div className="flex flex-col gap-4 rounded-lg border border-border bg-muted/20 p-3 sm:p-4">
         <p className="font-medium text-foreground">Border &amp; center style</p>
 
         <div className="flex flex-col gap-2">

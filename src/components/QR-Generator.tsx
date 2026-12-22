@@ -141,7 +141,10 @@ export default function QRCodeGenerator() {
   };
 
   return (
-    <div className="border mx-auto bg-accent flex flex-col p-2 w-full gap-2">
+    <div
+      id="generator"
+      className="border mx-auto bg-accent flex flex-col p-2 w-full gap-2 scroll-mt-20"
+    >
       <div className="border bg-background">
         <MorphingNav
           items={ITEMS}
@@ -151,7 +154,7 @@ export default function QRCodeGenerator() {
         />
       </div>
       <div className="flex flex-col lg:flex-row gap-2 border bg-background p-2">
-        <div className="flex flex-col w-full lg:w-3/4 gap-4 bg-background p-6">
+        <div className="flex flex-col w-full min-w-0 lg:w-3/4 gap-4 bg-background p-3 sm:p-6">
           <div className="flex flex-col text-start">
             <div className="flex flex-row items-center gap-2.5 self-start pb-4">
               <span className="flex size-6 shrink-0 items-center justify-center rounded-md bg-primary text-xs font-bold text-primary-foreground">
@@ -164,7 +167,7 @@ export default function QRCodeGenerator() {
             {renderFeatureContent()}
           </div>
           <Separator />
-          <div className="flex flex-col text-start">
+          <div className="flex min-w-0 flex-col text-start">
             <div className="flex flex-row items-center gap-2.5 self-start pb-4">
               <span className="flex size-6 shrink-0 items-center justify-center rounded-md bg-primary text-xs font-bold text-primary-foreground">
                 2
@@ -180,13 +183,13 @@ export default function QRCodeGenerator() {
               compact
               aria-label="Designs"
             />
-            <div className="p-2">{renderDesignContent()}</div>
+            <div className="p-1 sm:p-2">{renderDesignContent()}</div>
           </div>
         </div>
 
         {/* QR Display */}
         <div className="border w-full lg:w-1/4 bg-accent">
-          <div className="flex flex-col items-center gap-7 p-6 lg:sticky lg:top-60">
+          <div className="flex flex-col items-center gap-7 p-6 lg:sticky lg:top-20">
             <div className="flex flex-row items-center gap-2.5">
               <span className="flex size-6 shrink-0 items-center justify-center rounded-md bg-primary text-xs font-bold text-primary-foreground">
                 3

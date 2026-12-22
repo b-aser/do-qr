@@ -27,7 +27,7 @@ export default function NavBar({
   brand = "QR Code Generator",
   links = DEFAULT_LINKS,
   ctaLabel = "Create QR",
-  ctaHref = "#generator",
+  ctaHref = "/#generator",
 }: NavBarProps) {
   const [open, setOpen] = useState(false);
 

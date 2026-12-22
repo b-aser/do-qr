@@ -1,0 +1,27 @@
+# QR-er
+
+> Free, privacy-first custom QR code generator that runs 100% in the browser with no accounts, no cookies, no server uploads, and no scan tracking.
+
+## What QR-er Does
+- Generates **static** QR codes directly client-side using `qr-code-styling`.
+- Currently supports **Website (URL)** and **Text** payloads (additional tabs such as PDF, Images, vCard, and Video are scaffolded as placeholders).
+- Lets users customize:
+  - **17 body/dot shapes** (square, rounded, extra-rounded, dots, classy, classy-rounded, horizontal/vertical bars, stars, diamonds, crosses, clover X, plus, rounded plus, hearts, sparkles, confetti)
+  - **15 border (corner frame) styles** and **16 center dot styles**
+  - **Independent colors** for dots, background, borders, and center dots with one-click **Invert** controls
+  - **Custom logo upload** (local `FileReader` data URL, image files up to 2 MB, resizable 15%–50%)
+  - **Error correction levels** (`L`, `M`, `Q`, `H`)
+- Exports sharp **PNG, SVG, JPEG, and WebP** files locally (raster exports at 1024×1024 px).
+
+## Privacy Facts
+- No backend API routes or database.
+- No cookies, `localStorage`, or `sessionStorage`.
+- No user accounts, telemetry, analytics, or scan tracking.
+- Uploaded logo images stay exclusively in browser memory.
+
+## Key Pages
+- `/` — Interactive QR code generator and FAQ
+- `/privacy` — Full plain-language privacy policy describing the client-side architecture
+
+## Author
+- Developed by [b-aser](https://github.com/b-aser)
