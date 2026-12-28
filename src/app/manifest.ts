@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 
 import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: `${SITE_NAME} — Free Custom QR Code Generator`,
