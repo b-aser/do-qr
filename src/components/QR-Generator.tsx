@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import {
   ChevronDown,
+  Clock,
   Home,
   IdCard,
   Image,
@@ -16,7 +17,6 @@ import FrameDesign from "./design/frameDesign";
 import LogoDesign from "./design/logoDesign";
 import LevelDesign from "./design/levelDesign";
 import ShapeDesign from "./design/shapeDesign";
-import PDFQR from "./features/pdfQR";
 import TextQR from "./features/textQR";
 import WebsiteQR from "./features/websiteQR";
 import QRPreview, { type QRPreviewHandle } from "./qr-preview";
@@ -129,14 +129,42 @@ export default function QRCodeGenerator() {
             onChange={(text) => setContent((prev) => ({ ...prev, text }))}
           />
         );
-      case "pdf":
-        return <PDFQR />;
-      default:
+      default: {
+        const currentItem = ITEMS.find((item) => item.value === active);
+        const label = currentItem?.label ?? active;
+        const Icon = currentItem?.icon ?? Clock;
         return (
-          <div>
-            {ITEMS.find((item) => item.value === active)?.label ?? active}
+          <div className="flex flex-col items-center justify-center gap-2.5 rounded-lg border border-dashed border-border bg-muted/30 px-4 py-8 text-center">
+            <Icon className="size-6 text-muted-foreground" aria-hidden />
+            <div className="flex flex-wrap items-center justify-center gap-2">
+              <p className="text-sm font-medium text-foreground">{label} QR</p>
+              <span className="inline-flex items-center gap-1 rounded-full border border-border bg-background px-2 py-0.5 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+                <Clock className="size-3" aria-hidden />
+                Coming soon
+              </span>
+            </div>
+            <p className="max-w-sm text-xs text-muted-foreground">
+              {label} QR generation isn&apos;t available yet. Switch to{" "}
+              <button
+                type="button"
+                onClick={() => setActive("website")}
+                className="cursor-pointer font-medium text-foreground underline underline-offset-4 hover:text-primary"
+              >
+                Website
+              </button>{" "}
+              or{" "}
+              <button
+                type="button"
+                onClick={() => setActive("text")}
+                className="cursor-pointer font-medium text-foreground underline underline-offset-4 hover:text-primary"
+              >
+                Text
+              </button>{" "}
+              to generate a QR code now.
+            </p>
           </div>
         );
+      }
     }
   };
 
